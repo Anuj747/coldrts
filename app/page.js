@@ -147,7 +147,7 @@ export default function Home() {
             </p>
           </motion.div>
 
-          {/* Bablu Kaka (Right Mascot) */}
+          {/* Babu Kaka (Right Mascot) */}
           <motion.div
             initial={{ opacity: 0, x: 100 }}
             whileInView={{ opacity: 1, x: 0 }}
@@ -168,11 +168,11 @@ export default function Home() {
                 transition={{ delay: 0.7, type: "spring" }}
                 className="absolute -top-16 md:-top-20 bg-white text-black px-6 py-3 rounded-2xl rounded-br-none shadow-2xl font-bold text-lg text-center"
               >
-                And I&apos;m Bablu Kaka!
+                And I&apos;m Babu Kaka!
               </motion.div>
               <Image
                 src="/assets/Coldrts_mascot_v2.png"
-                alt="Bablu Kaka - Old Man Mascot"
+                alt="Babu Kaka - Old Man Mascot"
                 width={400}
                 height={600}
                 className="object-contain drop-shadow-2xl hover:scale-105 transition-transform duration-300"
@@ -245,12 +245,7 @@ export default function Home() {
                     />
                   </motion.div>
 
-                  {/* Additional Text Near Character */}
-                  <div className="absolute right-8 top-1/2 -translate-y-1/2 text-right hidden md:flex flex-col items-end opacity-70">
-                    <p className="text-xs font-bold uppercase w-32 leading-tight">
-                      {film.mainCharacter}
-                    </p>
-                  </div>
+
                 </div>
               </motion.div>
             </Link>

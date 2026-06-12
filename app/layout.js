@@ -9,8 +9,36 @@ const outfit = Outfit({
 });
 
 export const metadata = {
-  title: "Coldrts Animation Studio",
-  description: "High quality 3D animation studio.",
+  metadataBase: new URL("https://coldrts.vercel.app"),
+  title: {
+    default: "Coldrts Animation Studio",
+    template: "%s | Coldrts Animation Studio",
+  },
+  description: "Coldrts is an independent animation studio focused on original storytelling, stylized worlds, and cinematic visual experiences.",
+  keywords: ["animation studio", "2D animation", "3D animation", "independent filmmakers", "Veer Samman", "character design", "storytelling", "visual arts", "digital art", "Coldrts"],
+  authors: [{ name: "Prasad Lembhe" }, { name: "Anuj Arke" }],
+  openGraph: {
+    title: "Coldrts Animation Studio",
+    description: "Coldrts is an independent animation studio focused on original storytelling, stylized worlds, and cinematic visual experiences.",
+    url: "https://coldrts.vercel.app",
+    siteName: "Coldrts Animation Studio",
+    images: [
+      {
+        url: "/assets/Veer_samman_Poster.png",
+        width: 1200,
+        height: 630,
+        alt: "Coldrts Animation Studio",
+      },
+    ],
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Coldrts Animation Studio",
+    description: "Coldrts is an independent animation studio focused on original storytelling, stylized worlds, and cinematic visual experiences.",
+    images: ["/assets/Veer_samman_Poster.png"],
+  },
 };
 
 export default function RootLayout({ children }) {

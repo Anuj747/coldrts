@@ -20,13 +20,19 @@ export default function AboutPage() {
           </h1>
           <div className="text-gray-600 space-y-6 text-lg md:text-xl leading-relaxed text-justify">
             <p>
-              <strong>Coldrts Animation Studio</strong> is a passionate collective of storytellers, artists, and technical innovators dedicated to bringing extraordinary visions to life. We specialize in high-quality 2D and 3D animation, crafting immersive worlds and unforgettable characters.
+              <strong>Coldrts</strong> is an independent animation studio focused on original storytelling, stylized worlds, cinematic visual experiences. Built from a passion for animation and filmmaking, the studio creates emotionally driven stories that blend atmosphere, character, and imagination.
             </p>
             <p>
-              Born from a simple dream to push the boundaries of digital art, our studio has grown into a creative powerhouse. Whether we are crafting heartfelt short films like <em>Veer Samman</em> or developing the next generation of animated experiences, our philosophy remains the same: every frame must tell a story.
+              We believe animation is not just about movement it&apos;s about making people feel something. Every frame is designed with intention, from visual mood and world-building to subtle storytelling details.
             </p>
             <p>
-              We pride ourselves on our meticulous attention to detail, our collaborative spirit, and our unwavering commitment to producing cinematic quality content that resonates with audiences worldwide.
+              Coldrts explores original animated films, character-driven narratives, and experimental visual storytelling inspired by emotion, nostalgia, humor, and human connection.
+            </p>
+            <p>
+              The goal is simple: create stories and worlds people remember.
+            </p>
+            <p className="text-blue-600 font-bold italic pt-4">
+              Where Feelings Become Frames.
             </p>
           </div>
         </motion.div>

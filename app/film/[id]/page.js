@@ -25,9 +25,9 @@ const filmData = {
       </>
     ),
     carouselItems: [
-      { src: "/assets/neha.png", name: "Neha" },
-      { src: "/assets/Mother.png", name: "Mother" },
-      { src: "/assets/father.png", name: "Father" },
+      { src: "/assets/neha2.png", name: "Neha" },
+      { src: "/assets/Mother_v2.png", name: "Mother" },
+      { src: "/assets/father_v2.png", name: "Father" },
     ],
   }
 };
