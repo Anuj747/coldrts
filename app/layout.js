@@ -14,6 +14,9 @@ export const metadata = {
     default: "Coldrts Animation Studio",
     template: "%s | Coldrts Animation Studio",
   },
+  verification: {
+    google: "NAtfabCyv15JRVBAe5BwNc_NdRwOsf1aEpg-Y2YK05g",
+  },
   description: "Coldrts is an independent animation studio focused on original storytelling, stylized worlds, and cinematic visual experiences.",
   keywords: ["animation studio", "2D animation", "3D animation", "independent filmmakers", "Veer Samman", "character design", "storytelling", "visual arts", "digital art", "Coldrts"],
   authors: [{ name: "Prasad Lembhe" }, { name: "Anuj Arke" }],
